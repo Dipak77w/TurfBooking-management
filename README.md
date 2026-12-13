@@ -124,7 +124,7 @@ All 10 unit and integration tests will execute and report `OK`.
 
 ---
 
-## 📁 Project Directory Structure
+## 📁 Project Directory Structure For Accessing As open source project 
 ```
 MINITURF/
 │   manage.py
